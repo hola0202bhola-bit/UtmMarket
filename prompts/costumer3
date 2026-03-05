@@ -1,0 +1,21 @@
+**Prompt:**
+
+Diseña una solución técnica para implementar la funcionalidad "Consultar ventas por fecha" en una aplicación de consola. Asegúrate de incluir los siguientes elementos:
+
+1. **Interfaz de Usuario (UX)**:
+   - Describe cómo se integrará la opción "Consultar ventas por fecha" en el menú principal de la consola.
+
+2. **Captura de Datos**:
+   - Explica el proceso de solicitud al usuario para ingresar una "Fecha de Inicio" y una "Fecha de Fin".
+   - Detalla cómo validar las entradas de fecha utilizando `DateTime.TryParse`, asegurando que el formato de fecha sea correcto.
+
+3. **Orquestación**:
+   - Indica cómo la UI consumirá el caso de uso `IFetchSalesByFilterUseCase` y qué objeto `SaleFilter` se enviará con los rangos de fechas capturados.
+
+4. **Visualización**:
+   - Describe cómo los resultados de las ventas se mostrarán en una tabla en la consola, incluyendo las columnas de Folio, Fecha y Monto Total de la venta. Especifica el formato de la tabla.
+
+5. **Restricción de Arquitectura**:
+   - Incluye consideraciones sobre la creación de un `IServiceScope` manual para cada ciclo de ejecución, dado que se trata de una aplicación de consola.
+
+Asegúrate de que la solución sea clara, estructurada y que incluya ejemplos de código donde sea pertinente.

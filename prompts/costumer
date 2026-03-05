@@ -1,0 +1,26 @@
+Design a system to manage customer data for a business focused on identifying purchasing behaviors for loyalty strategies. 
+
+1. **Model Creation:**
+   - Create a class named `Customer.cs` with the following properties:
+     - `CustomerId`: A unique identifier for the customer.
+     - `FullName`: The full name of the customer.
+     - `Email`: The email address of the customer. Implement validation logic in the setter to ensure the email format is correct, utilizing the `field` keyword introduced in C# 14.
+     - `IsActive`: A boolean indicating whether the customer is currently active.
+
+2. **Persistence Contract:**
+   - Define an interface named `ICustomerRepository.cs` within the Core layer with the following methods:
+     - `Task<Customer> GetByEmailAsync(string email)`: Asynchronously retrieves a customer by their email address.
+     - `Task AddAsync(Customer customer)`: Asynchronously adds a new customer to the repository.
+
+3. **Infrastructure Implementation:**
+   - Implement a concrete repository that supports manual mapping using `SqlDataReader`. This approach should ensure full compatibility with Native AOT (Ahead-Of-Time compilation).
+
+4. **Coding Standards:**
+   - Ensure the use of **Primary Constructors** for all classes and interfaces involved in dependency injection to maintain code consistency and clarity.
+
+**Instructions for Developers:**
+- Ensure adherence to all specified requirements and standards.
+- Validate email addresses rigorously to avoid data integrity issues.
+- Utilize asynchronous programming patterns to enhance performance.
+- Document all methods and classes thoroughly for maintainability.
+```
